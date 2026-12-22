@@ -108,6 +108,23 @@ function firstJsonLdObject(html) {
   return {};
 }
 
+export function buildPreviewText(excerpt, maxLength = 160) {
+  const text = String(excerpt ?? "");
+  if (maxLength <= 0) return "";
+  if (text.length <= maxLength) return text;
+  const ellipsis = "…";
+  if (maxLength === 1) return ellipsis;
+  const budget = maxLength - ellipsis.length;
+  let slice = text.slice(0, budget);
+  // If the cut lands inside a token (word, number, or model name like S1.25),
+  // drop that whole token instead of splitting it.
+  if (budget < text.length && !/\s/.test(text[budget])) {
+    slice = slice.replace(/\S+$/, "");
+  }
+  slice = slice.replace(/\s+$/, "");
+  return slice.length > 0 ? `${slice}${ellipsis}` : ellipsis;
+}
+
 function sentencesFrom(...sources) {
   const sentences = [];
   for (const source of sources) {
@@ -289,7 +306,7 @@ async function main() {
 
   const metadata = {
     suggestedSubject: `New this week: ${article.title}`,
-    previewText: article.excerpt.slice(0, 160),
+    previewText: buildPreviewText(article.excerpt, 160),
     fromName: config.fromName,
     fromAddress: config.fromAddress,
     listName: config.listName,
@@ -324,7 +341,9 @@ async function main() {
   });
 }
 
-main().catch((error) => {
-  console.error(`NEWSLETTER_PREP_FAILED: ${error.message}`);
-  process.exitCode = 1;
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(`NEWSLETTER_PREP_FAILED: ${error.message}`);
+    process.exitCode = 1;
+  });
+}
