@@ -1087,7 +1087,7 @@ function buildHTML({ slug, title, description, ogImage, topic, bodyHTML, date, d
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
   <link rel="preconnect" href="https://images.pexels.com" crossorigin />
   <link rel="preconnect" href="https://m.media-amazon.com" crossorigin />
-  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/style.css?v=20261227" />
   <script src="https://analytics.ahrefs.com/analytics.js" data-key="j9FlobP0cqeKUsyYo3HRlw" async></script>
   <script type="application/ld+json">
   {
@@ -1213,7 +1213,7 @@ function buildHTML({ slug, title, description, ogImage, topic, bodyHTML, date, d
 
 ${articleFooter}
 
-<script src="../js/main.js"><\/script>
+<script src="../js/main.js?v=20261227"><\/script>
 <script src="../js/amazon.js"><\/script>
 <script src="../js/guide-commerce.js"><\/script>
 ${buildMobileStickyCta()}
