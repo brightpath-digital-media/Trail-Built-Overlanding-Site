@@ -21,6 +21,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; }
+main { scroll-margin-top: 66px; } /* 64px sticky header + 2px border, so the skip link target is not hidden */
 
 body {
   background: var(--bg);
