@@ -1123,7 +1123,7 @@ function buildHTML({ slug, title, description, ogImage, topic, bodyHTML, date, d
   ${commerceSchemas.map(schema => `<script data-guide-commerce-schema="true" type="application/ld+json">${JSON.stringify(schema)}</script>`).join('\n  ')}
 </head>
 <body>
-
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
   <div class="container header-inner">
     <a href="../index.html" class="logo">Trail<span>Built</span></a>
@@ -1139,7 +1139,7 @@ function buildHTML({ slug, title, description, ogImage, topic, bodyHTML, date, d
   </div>
 </header>
 
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <div class="article-header">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
