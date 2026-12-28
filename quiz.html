@@ -453,6 +453,16 @@
 // ── Trail Built Vehicle Quiz ──────────────────────────────────────────────────
 const QUIZ_KEY = "trailbuilt_vehicle_type";
 
+const GUIDE_TITLES = {
+  "articles/best-overlanding-recovery-gear.html": "Recovery gear",
+  "articles/best-overlanding-fridges.html": "Fridges",
+  "articles/best-overlanding-winches.html": "Winches",
+  "articles/best-off-road-light-bars.html": "Off-road light bars",
+  "articles/rooftop-tent-buying-guide.html": "Rooftop tents",
+  "articles/best-overlanding-solar-generators-and-power-banks.html": "Solar and power"
+};
+function guideTitle(url) { return GUIDE_TITLES[url] || "Gear guide"; }
+
 const QUESTIONS = [
   {
     id: "vehicle",
@@ -668,8 +678,11 @@ function renderQuestion() {
     <div class="qz-options">
       ${q.options.map(opt => `
         <button class="qz-option${selected === opt.value ? ' selected' : ''}" data-value="${opt.value}" type="button">
-          ${opt.icon.startsWith('http') ? `<img class="qz-option-icon-img" src="${opt.icon.includes('&h=') || opt.icon.includes('?h=') ? opt.icon : opt.icon + '&fit=crop&h=96'}" alt="${opt.label}" loading="lazy" width="48" height="48">` : `<span class="qz-option-icon">Check current price</span>`}
-          <span>Check current price</span>
+          ${opt.icon.startsWith('http') ? `<img class="qz-option-icon-img" src="${opt.icon.includes('&h=') || opt.icon.includes('?h=') ? opt.icon : opt.icon + '&fit=crop&h=96'}" alt="${opt.label}" loading="lazy" width="48" height="48">` : `<span class="qz-option-icon">${opt.icon}</span>`}
+          <span>
+            <div class="qz-option-label">${opt.label}</div>
+            <div class="qz-option-desc">${opt.desc}</div>
+          </span>
         </button>
       `).join("")}
     </div>
@@ -730,12 +743,11 @@ function showResult(vehicleType) {
   document.getElementById("result-products").innerHTML = r.products.map(p => `
     <a href="${p.url}" class="card qz-product-link">
       <div class="card-img">
-        <img src="${p.img}" alt="${p.alt}" loading="lazy" />
+        <img src="${p.img}" alt="" loading="lazy" />
       </div>
       <div class="card-body">
-        <div class="card-meta"><span class="badge">Check current price</span></div>
-        <h3 style="font-size:0.92rem;">Research-based equipment planning</h3>
-        <div class="qz-product-cta">Read review &rarr;</div>
+        <h3 style="font-size:0.92rem;">${guideTitle(p.url)}</h3>
+        <div class="qz-product-cta">Read the buying guide &rarr;</div>
       </div>
     </a>
   `).join("");
