@@ -453,6 +453,16 @@
 // ── Trail Built Vehicle Quiz ──────────────────────────────────────────────────
 const QUIZ_KEY = "trailbuilt_vehicle_type";
 
+const GUIDE_TITLES = {
+  "articles/best-overlanding-recovery-gear.html": "Recovery gear",
+  "articles/best-overlanding-fridges.html": "Fridges",
+  "articles/best-overlanding-winches.html": "Winches",
+  "articles/best-off-road-light-bars.html": "Off-road light bars",
+  "articles/rooftop-tent-buying-guide.html": "Rooftop tents",
+  "articles/best-overlanding-solar-generators-and-power-banks.html": "Solar and power"
+};
+function guideTitle(url) { return GUIDE_TITLES[url] || "Gear guide"; }
+
 const QUESTIONS = [
   {
     id: "vehicle",
@@ -716,16 +726,6 @@ function finishQuiz() {
 }
 
 // ── Show result ───────────────────────────────────────────────────────────────
-const GUIDE_TITLES = {
-  "articles/best-overlanding-recovery-gear.html": "Recovery gear",
-  "articles/best-overlanding-fridges.html": "Fridges",
-  "articles/best-overlanding-winches.html": "Winches",
-  "articles/best-off-road-light-bars.html": "Off-road light bars",
-  "articles/rooftop-tent-buying-guide.html": "Rooftop tents",
-  "articles/best-overlanding-solar-generators-and-power-banks.html": "Solar and power"
-};
-function guideTitle(url) { return GUIDE_TITLES[url] || "Gear guide"; }
-
 function showResult(vehicleType) {
   const r = RESULTS[vehicleType] || RESULTS.suv;
 
@@ -743,7 +743,7 @@ function showResult(vehicleType) {
   document.getElementById("result-products").innerHTML = r.products.map(p => `
     <a href="${p.url}" class="card qz-product-link">
       <div class="card-img">
-        <img src="${p.img}" alt="${guideTitle(p.url)}" loading="lazy" />
+        <img src="${p.img}" alt="" loading="lazy" />
       </div>
       <div class="card-body">
         <h3 style="font-size:0.92rem;">${guideTitle(p.url)}</h3>
