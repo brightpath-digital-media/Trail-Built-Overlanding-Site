@@ -28,13 +28,13 @@
   <title>What&#x27;s Your Overlanding Style? | Trail Built Overland</title>
   <meta name="description" content="Answer 5 quick questions and get buying guides based only on your vehicle type to help plan your build." />
   <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland's Your Overlanding Style? — Trail Built" />
+  <meta property="og:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland" />
   <meta property="og:description" content="Get buying guides based only on your vehicle type through a short guided quiz." />
   <meta property="og:url" content="https://trailbuiltoverland.com/quiz.html" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://images.pexels.com/photos/8648642/pexels-photo-8648642.jpeg?auto=compress&cs=tinysrgb&w=1200" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland's Your Overlanding Style? — Trail Built" />
+  <meta name="twitter:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland" />
   <meta name="twitter:description" content="Get buying guides based only on your vehicle type through a short guided quiz." />
   <meta name="twitter:image" content="https://images.pexels.com/photos/8648642/pexels-photo-8648642.jpeg?auto=compress&cs=tinysrgb&w=1200" />
   
@@ -263,7 +263,7 @@
     <div id="state-intro">
       <div class="section-tag">Vehicle-Based Recommendations</div>
       <h1>What's Your Overlanding Style?</h1>
-      <p>Answer five quick questions to receive buying guides based only on your vehicle type, plus a free weekly digest tailored to vehicle type.</p>
+      <p>Answer five quick questions to receive buying guides based only on your vehicle type, plus a free weekly digest.</p>
       <div class="hero-btns" style="margin-top:28px;">
         <button id="start-quiz-btn" class="btn btn-primary" style="font-size:1rem;padding:14px 32px;">Start the Quiz &rarr;</button>
         <span style="display:flex;align-items:center;gap:8px;color:var(--muted);font-size:0.85rem;">&#9201; Takes about 2 minutes</span>
@@ -347,7 +347,7 @@
             <div class="newsletter-text">
               <div class="section-tag">Free Gear Guide</div>
               <h2>Get Your Full Gear List</h2>
-              <p id="result-email-desc">Includes buying guides based on your vehicle type and weekly overlanding tips.</p>
+              <p id="result-email-desc">Your vehicle gear checklist downloads right after signup, and a weekly overlanding email follows.</p>
             </div>
             <div id="eo-quiz-widget">
               <form id="qz-email-form" onsubmit="handleQuizEmailSubmit(event)" novalidate>
@@ -737,7 +737,7 @@ function showResult(vehicleType) {
   document.getElementById("result-guide-link-2").href = r.guideUrl;
   document.getElementById("breadcrumb-current").textContent = "Your Result";
   document.getElementById("result-email-desc").textContent =
-    `We'll send buying guides based only on your vehicle type plus weekly overlanding tips.`;
+    `Your vehicle gear checklist downloads right after signup, and a weekly overlanding email follows.`;
 
   // Product cards — full .card class, same as article listing cards
   document.getElementById("result-products").innerHTML = r.products.map(p => `
