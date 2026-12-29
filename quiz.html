@@ -26,16 +26,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="canonical" href="https://trailbuiltoverland.com/quiz.html" />
   <title>What&#x27;s Your Overlanding Style? | Trail Built Overland</title>
-  <meta name="description" content="Answer 5 quick questions and get a personalized overlanding gear list matched to your vehicle, experience level, and adventure style." />
+  <meta name="description" content="Answer 5 quick questions and get buying guides based only on your vehicle type to help plan your build." />
   <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland's Your Overlanding Style? — Trail Built" />
-  <meta property="og:description" content="Get personalized gear recommendations matched to your rig and adventure style through a short guided quiz." />
+  <meta property="og:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland" />
+  <meta property="og:description" content="Get buying guides based only on your vehicle type through a short guided quiz." />
   <meta property="og:url" content="https://trailbuiltoverland.com/quiz.html" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://images.pexels.com/photos/8648642/pexels-photo-8648642.jpeg?auto=compress&cs=tinysrgb&w=1200" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland's Your Overlanding Style? — Trail Built" />
-  <meta name="twitter:description" content="Get personalized gear recommendations matched to your rig and adventure style through a short guided quiz." />
+  <meta name="twitter:title" content="What&#x27;s Your Overlanding Style? | Trail Built Overland" />
+  <meta name="twitter:description" content="Get buying guides based only on your vehicle type through a short guided quiz." />
   <meta name="twitter:image" content="https://images.pexels.com/photos/8648642/pexels-photo-8648642.jpeg?auto=compress&cs=tinysrgb&w=1200" />
   
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
@@ -140,12 +140,14 @@
       flex-shrink: 0;
     }
     .qz-option-label {
+      display: block;
       font-weight: 700;
       font-size: 0.95rem;
       margin-bottom: 3px;
       color: var(--text);
     }
     .qz-option-desc {
+      display: block;
       font-size: 0.78rem;
       color: var(--muted);
       line-height: 1.45;
@@ -221,7 +223,7 @@
       .qz-nav .btn-primary { flex: none; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"What's Your Overlanding Style? — Trail Built","description":"Find your overlanding style and get personalized gear recommendations.","url":"https://trailbuiltoverland.com/quiz.html","isPartOf":{"@id":"https://trailbuiltoverland.com/#website"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"What's Your Overlanding Style? — Trail Built","description":"Get buying guides based only on your vehicle type.","url":"https://trailbuiltoverland.com/quiz.html","isPartOf":{"@id":"https://trailbuiltoverland.com/#website"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trailbuiltoverland.com/"},{"@type":"ListItem","position":2,"name":"Overlanding Style Quiz","item":"https://trailbuiltoverland.com/quiz.html"}]}</script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="j9FlobP0cqeKUsyYo3HRlw" async></script>
 </head>
@@ -261,9 +263,9 @@
 
     <!-- ── STATE 1: INTRO ── -->
     <div id="state-intro">
-      <div class="section-tag">Personalized Recommendations</div>
+      <div class="section-tag">Vehicle-Based Recommendations</div>
       <h1>What's Your Overlanding Style?</h1>
-      <p>Answer five quick questions to receive a gear list matched to rig, terrain, and budget, plus a free weekly digest tailored to vehicle type.</p>
+      <p>Answer five quick questions to receive buying guides based only on your vehicle type, plus a free weekly digest.</p>
       <div class="hero-btns" style="margin-top:28px;">
         <button id="start-quiz-btn" class="btn btn-primary" style="font-size:1rem;padding:14px 32px;">Start the Quiz &rarr;</button>
         <span style="display:flex;align-items:center;gap:8px;color:var(--muted);font-size:0.85rem;">&#9201; Takes about 2 minutes</span>
@@ -333,8 +335,8 @@
       <!-- Product grid -->
       <div class="section-header" style="margin-bottom:24px;">
         <div>
-          <div class="section-tag">Your Top Picks</div>
-          <h2 style="font-size:1.4rem;font-weight:800;margin-top:4px;">Recommended gear for selected rig</h2>
+          <div class="section-tag">Buying Guides</div>
+          <h2 style="font-size:1.4rem;font-weight:800;margin-top:4px;">Buying guides for your selected rig</h2>
         </div>
         <a id="result-guide-link-2" href="build-guides.html" class="see-all">Full Build Guide &rarr;</a>
       </div>
@@ -347,7 +349,7 @@
             <div class="newsletter-text">
               <div class="section-tag">Free Gear Guide</div>
               <h2>Get Your Full Gear List</h2>
-              <p id="result-email-desc">Includes a personalized gear list and weekly overlanding tips matched to the selected rig.</p>
+              <p id="result-email-desc">Your vehicle gear checklist downloads right after signup, and a weekly overlanding email follows.</p>
             </div>
             <div id="eo-quiz-widget">
               <form id="qz-email-form" onsubmit="handleQuizEmailSubmit(event)" novalidate>
@@ -467,7 +469,7 @@ const QUESTIONS = [
   {
     id: "vehicle",
     question: "What's your rig?",
-    subtitle: "This shapes everything — suspension, storage, and recovery gear.",
+    subtitle: "Your vehicle answer determines which buying guides you'll see.",
     options: [
       { value: "truck", icon: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=80&q=80", label: "Truck",        desc: "F-150, Tacoma, Tundra, Silverado, etc." },
       { value: "suv",   icon: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=80&q=80", label: "SUV / 4x4",    desc: "4Runner, Land Cruiser, Sequoia, etc." },
@@ -478,7 +480,7 @@ const QUESTIONS = [
   {
     id: "experience",
     question: "How long have you been overlanding?",
-    subtitle: "We'll calibrate gear complexity to your experience level.",
+    subtitle: "For context only — your gear suggestions are based only on your vehicle.",
     options: [
       { value: "beginner",     icon: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=80&q=80", label: "Just starting out", desc: "First build or first season" },
       { value: "intermediate", icon: "https://images.unsplash.com/photo-1501555088652-021faa106b9b?w=80&q=80", label: "1–3 seasons",       desc: "Have the basics, leveling up" },
@@ -489,7 +491,7 @@ const QUESTIONS = [
   {
     id: "terrain",
     question: "Where do you mostly wheel?",
-    subtitle: "Terrain determines your recovery and suspension priorities.",
+    subtitle: "For context only — your gear suggestions are based only on your vehicle.",
     options: [
       { value: "forest",   icon: "🌲", label: "Forest / Dirt Roads", desc: "Logging roads, forest service roads" },
       { value: "desert",   icon: "🏜️", label: "Desert / Sand",       desc: "Moab, Baja, dunes, dry washes" },
@@ -500,7 +502,7 @@ const QUESTIONS = [
   {
     id: "priority",
     question: "What's your biggest gear gap right now?",
-    subtitle: "We'll lead with the category you need most.",
+    subtitle: "For context only — your gear suggestions are based only on your vehicle.",
     options: [
       { value: "recovery", icon: "🪝", label: "Recovery & Safety", desc: "Winch, traction boards, straps" },
       { value: "sleep",    icon: "🛏️", label: "Sleep & Shelter",   desc: "RTT, tent, sleeping system" },
@@ -511,7 +513,7 @@ const QUESTIONS = [
   {
     id: "budget",
     question: "What's your gear budget per year?",
-    subtitle: "We'll tailor recommendations to your spend level.",
+    subtitle: "For context only — your gear suggestions are based only on your vehicle.",
     options: [
       { value: "budget",    icon: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=80&q=80", label: "Entry",          desc: "Streamlined planning choices" },
       { value: "mid",       icon: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=80&q=80", label: "Mid-range",      desc: "Balanced planning choices" },
@@ -530,7 +532,7 @@ const RESULTS = {
       { name: "MaxTrax MKII Recovery Boards", url: "articles/best-overlanding-recovery-gear.html", tag: "Top Recovery Pick", img: "https://images.unsplash.com/photo-1765519415962-89f771cbcbd0?w=600&q=80", alt: "MaxTrax MKII recovery boards" },
       { name: "Dometic CFX3 55 Fridge",        url: "articles/best-overlanding-fridges.html",       tag: "Best Fridge",       img: "https://images.unsplash.com/photo-1466220549276-aef9ce186540?w=600&q=80", alt: "Dometic CFX3 55 portable fridge" },
       { name: "WARN VR EVO 10-S Winch",        url: "articles/best-overlanding-winches.html",       tag: "Best Winch",        img: "https://images.unsplash.com/photo-1759428925891-eb797202e3b2?w=600&q=80", alt: "WARN VR EVO winch on truck" },
-      { name: "Baja Designs Squadron Pro",      url: "articles/best-off-road-light-bars.html",      tag: "Best Lighting",     img: "https://images.pexels.com/photos/30954662/pexels-photo-30954662/free-photo-of-smartphone-gps-navigation-on-car-dashboard.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Off-road LED light bar" },
+      { name: "Baja Designs Squadron Pro",      url: "articles/best-off-road-light-bars.html",      tag: "Best Lighting",     img: "https://images.pexels.com/photos/16656567/pexels-photo-16656567.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Off-road LED light bar" },
     ],
     guideUrl: "build-guides.html"
   },
@@ -542,7 +544,7 @@ const RESULTS = {
       { name: "iKamper Skycamp 3.0 RTT",   url: "articles/rooftop-tent-buying-guide.html",        tag: "Top RTT Pick",  img: "https://images.pexels.com/photos/37934195/pexels-photo-37934195/free-photo-of-suv-with-rooftop-tent-camping-at-sunset.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "SUV with rooftop tent in mountains" },
       { name: "Renogy 200W Solar Kit",      url: "articles/best-overlanding-solar-generators-and-power-banks.html", tag: "Best Solar",    img: "https://images.pexels.com/photos/35647780/pexels-photo-35647780/free-photo-of-mobile-solar-panel-trailer-in-urban-setting.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Solar panel at overlanding camp" },
       { name: "WARN Zeon 10-S Winch",       url: "articles/best-overlanding-winches.html",         tag: "Best Winch",    img: "https://images.unsplash.com/photo-1759428925891-eb797202e3b2?w=600&q=80", alt: "WARN Zeon winch on 4Runner" },
-      { name: "ARB Intensity Solis Lights", url: "articles/best-off-road-light-bars.html",         tag: "Best Lighting", img: "https://images.pexels.com/photos/30954662/pexels-photo-30954662/free-photo-of-smartphone-gps-navigation-on-car-dashboard.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "ARB LED lights on SUV" },
+      { name: "ARB Intensity Solis Lights", url: "articles/best-off-road-light-bars.html",         tag: "Best Lighting", img: "https://images.pexels.com/photos/16656567/pexels-photo-16656567.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "ARB LED lights on SUV" },
     ],
     guideUrl: "articles/4runner-5th-gen-overland-build-guide.html"
   },
@@ -554,7 +556,7 @@ const RESULTS = {
       { name: "WARN VR EVO 10-S Winch",      url: "articles/best-overlanding-winches.html",         tag: "Best Winch",    img: "https://images.unsplash.com/photo-1759428925891-eb797202e3b2?w=600&q=80", alt: "WARN winch on Jeep Wrangler" },
       { name: "MaxTrax MKII Recovery Boards", url: "articles/best-overlanding-recovery-gear.html",  tag: "Top Recovery",  img: "https://images.unsplash.com/photo-1765519415962-89f771cbcbd0?w=600&q=80", alt: "MaxTrax recovery boards" },
       { name: "Smittybilt Overlander RTT",    url: "articles/rooftop-tent-buying-guide.html",       tag: "Best RTT",      img: "https://images.pexels.com/photos/37934195/pexels-photo-37934195/free-photo-of-suv-with-rooftop-tent-camping-at-sunset.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Rooftop tent on Jeep" },
-      { name: "KC HiLiTES Gravity LED Pro6",  url: "articles/best-off-road-light-bars.html",        tag: "Best Lighting", img: "https://images.pexels.com/photos/30954662/pexels-photo-30954662/free-photo-of-smartphone-gps-navigation-on-car-dashboard.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "KC HiLiTES LED light bar" },
+      { name: "KC HiLiTES Gravity LED Pro6",  url: "articles/best-off-road-light-bars.html",        tag: "Best Lighting", img: "https://images.pexels.com/photos/16656567/pexels-photo-16656567.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "KC HiLiTES LED light bar" },
     ],
     guideUrl: "articles/jeep-wrangler-overland-build-guide.html"
   },
@@ -566,7 +568,7 @@ const RESULTS = {
       { name: "EcoFlow Delta Pro Power Station", url: "articles/best-overlanding-solar-generators-and-power-banks.html", tag: "Best Power",    img: "https://images.pexels.com/photos/35647780/pexels-photo-35647780/free-photo-of-mobile-solar-panel-trailer-in-urban-setting.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "EcoFlow power station at camp" },
       { name: "Dometic CFX3 45 Fridge",          url: "articles/best-overlanding-fridges.html",        tag: "Best Fridge",   img: "https://images.unsplash.com/photo-1466220549276-aef9ce186540?w=600&q=80", alt: "Dometic fridge in van" },
       { name: "MaxTrax MKII Recovery Boards",    url: "articles/best-overlanding-recovery-gear.html",  tag: "Top Recovery",  img: "https://images.unsplash.com/photo-1765519415962-89f771cbcbd0?w=600&q=80", alt: "MaxTrax recovery boards" },
-      { name: "Baja Designs S8 Light Bar",       url: "articles/best-off-road-light-bars.html",        tag: "Best Lighting", img: "https://images.pexels.com/photos/30954662/pexels-photo-30954662/free-photo-of-smartphone-gps-navigation-on-car-dashboard.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Baja Designs light bar on van" },
+      { name: "Baja Designs S8 Light Bar",       url: "articles/best-off-road-light-bars.html",        tag: "Best Lighting", img: "https://images.pexels.com/photos/16656567/pexels-photo-16656567.jpeg?auto=compress&cs=tinysrgb&w=1200", alt: "Baja Designs light bar on van" },
     ],
     guideUrl: "build-guides.html"
   }
@@ -680,8 +682,8 @@ function renderQuestion() {
         <button class="qz-option${selected === opt.value ? ' selected' : ''}" data-value="${opt.value}" type="button">
           ${opt.icon.startsWith('http') ? `<img class="qz-option-icon-img" src="${opt.icon.includes('&h=') || opt.icon.includes('?h=') ? opt.icon : opt.icon + '&fit=crop&h=96'}" alt="${opt.label}" loading="lazy" width="48" height="48">` : `<span class="qz-option-icon">${opt.icon}</span>`}
           <span>
-            <div class="qz-option-label">${opt.label}</div>
-            <div class="qz-option-desc">${opt.desc}</div>
+            <span class="qz-option-label">${opt.label}</span>
+            <span class="qz-option-desc">${opt.desc}</span>
           </span>
         </button>
       `).join("")}
@@ -737,7 +739,7 @@ function showResult(vehicleType) {
   document.getElementById("result-guide-link-2").href = r.guideUrl;
   document.getElementById("breadcrumb-current").textContent = "Your Result";
   document.getElementById("result-email-desc").textContent =
-    `We'll send your personalized ${r.badge.toLowerCase()} gear list plus weekly overlanding tips.`;
+    `Your vehicle gear checklist downloads right after signup, and a weekly overlanding email follows.`;
 
   // Product cards — full .card class, same as article listing cards
   document.getElementById("result-products").innerHTML = r.products.map(p => `
