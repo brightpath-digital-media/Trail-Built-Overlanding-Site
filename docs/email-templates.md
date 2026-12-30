@@ -156,8 +156,8 @@ Here are four of our most-read reviews to get you started:
 
 4. **Best Overlanding Light Bars** — Auxiliary-lighting comparison guidance covering brightness, beam pattern, and waterproofing specifications. [Read the review →](https://trailbuiltoverland.com/articles/best-overlanding-light-bars)
 
-**Take the Quiz: Find Gear for Your Rig**
-Not sure where to start? Take our 5-question quiz and we'll recommend the best gear for your specific vehicle type and budget.
+**Take the Quiz: Find Buying Guides for Your Rig**
+Not sure where to start? Take our 5-question quiz and we'll point you to buying guides based on your vehicle type.
 [Take the quiz →](https://trailbuiltoverland.com/quiz.html)
 
 Every Monday, we send one new gear review or head-to-head comparison — no fluff, no manufacturer freebies, no sponsored content.
