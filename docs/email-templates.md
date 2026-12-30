@@ -154,7 +154,7 @@ Here are four of our reviews to get you started:
 
 3. **Best Overlanding Winches** — A guide to choosing a winch for your rig, with head-to-head comparisons across models. [Read the review →](https://trailbuiltoverland.com/articles/best-overlanding-winches)
 
-4. **Best Overlanding Light Bars** — Auxiliary-lighting comparison guidance covering brightness, beam pattern, and waterproofing specifications. [Read the review →](https://trailbuiltoverland.com/articles/best-overlanding-light-bars)
+4. **Best Overlanding Light Bars** — Auxiliary-lighting comparison guidance covering brightness, beam pattern, and waterproofing specifications. [Read the review →](https://trailbuiltoverland.com/articles/best-off-road-light-bars)
 
 **Take the Quiz: Find Buying Guides for Your Rig**
 Not sure where to start? Take our 5-question quiz and we'll point you to buying guides based on your vehicle type.
