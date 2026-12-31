@@ -20,11 +20,11 @@ Our guides are research-based: they compare manufacturer specifications, verifie
 
 1. **Warn VR EVO 12-S Winch** — A premium winch option with synthetic rope, IP68 waterproofing, and a series-wound motor. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-winches)
 
-2. **MaxTrax MKII Recovery Boards** — Recovery boards; check the manufacturer's specifications for fitment and storage. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-recovery-gear)
+2. **MAXTRAX MKII Recovery Boards** — Traction boards you can roof-mount; the guide cites Australian-made fiber-reinforced engineering-grade nylon, six glove-friendly handles with a built-in shovel at each end, and a lifetime warranty. [See our guide →](https://trailbuiltoverland.com/articles/best-packable-overlanding-gear-that-earns-its-space.html#maxtrax-mkii)
 
 3. **Dometic CFX3 55 Fridge/Freezer** — A dual-zone fridge/freezer option for truck beds. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-fridges)
 
-4. **Renogy Solar Panels 200 Watt, N-Type Solar Panel** — A 200-watt panel option for larger solar collection; panel form factor and mounting need to match the vehicle and storage plan. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-solar-power-setup-guide)
+4. **Renogy Solar Panels 200 Watt, N-Type Solar Panel** — A 200-watt panel option for larger solar collection; panel form factor and mounting need to match the vehicle and storage plan. [See our guide →](https://trailbuiltoverland.com/articles/best-overlanding-solar-power-setup-guide)
 
 **Editor's Pick: Warn VR EVO 12-S Winch**
 If you're planning recovery gear, a winch is a common place to start. The Warn VR EVO 12-S is our pick for a premium winch; see the full review for specifications and warranty details.
@@ -50,17 +50,17 @@ SUVs pair a capable platform with a comfortable interior that doubles as your ba
 
 Here are four starter-kit picks for an SUV build:
 
-1. **ARB BASE Rack** — A roof rack option for SUV builds; check fitment for your specific SUV platform. [See our full review →](https://trailbuiltoverland.com/categories/sleeping-camp)
+1. **Helinox Chair One** — A camp chair that packs to the size of a water bottle; the guide cites a weight of about 2 pounds, a packed size of 4.5 by 4.5 by 14 inches, and a 320 pound capacity. [See our guide →](https://trailbuiltoverland.com/articles/best-packable-overlanding-gear-that-earns-its-space.html#helinox-chair-one)
 
-2. **MaxTrax MKII Recovery Boards** — Recovery boards; check the manufacturer's specifications for fitment and storage. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-recovery-gear)
+2. **MAXTRAX MKII Recovery Boards** — Traction boards you can roof-mount; the guide cites Australian-made fiber-reinforced engineering-grade nylon, six glove-friendly handles with a built-in shovel at each end, and a lifetime warranty. [See our guide →](https://trailbuiltoverland.com/articles/best-packable-overlanding-gear-that-earns-its-space.html#maxtrax-mkii)
 
-3. **Dometic CFX5 35L Electric Cooler** — A 35-liter portable refrigerator/freezer, the current 35 L version following the discontinued CFX3 35; check the manufacturer's specifications for fitment in your SUV cargo area. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-fridges)
+3. **Dometic CFX5 35L Electric Cooler** — A 35-liter portable refrigerator/freezer, the current 35 L version following the discontinued CFX3 35; check the manufacturer's specifications for fitment in your SUV cargo area. [See our guide →](https://trailbuiltoverland.com/articles/best-overlanding-fridges)
 
 4. **Rigid Industries SR-Series 50" LED Light Bar** — An auxiliary-lighting option available in flood, spot, and combo configurations, with a manufacturer lifetime warranty. [See our full review →](https://trailbuiltoverland.com/articles/best-off-road-light-bars)
 
-**Editor's Pick: Dometic CFX5 35L Electric Cooler**
-The CFX5 35L is the current 35 L portable refrigerator/freezer, following the discontinued CFX3 35; check the manufacturer's specifications for fitment in your SUV cargo area.
-[See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-fridges)
+**From our fridge guide: Dometic CFX5 35L Electric Cooler**
+The CFX5 35L is listed in our fridge guide as the current 35 L version following the discontinued CFX3 35; check the manufacturer's specifications for fitment in your SUV cargo area.
+[See our guide →](https://trailbuiltoverland.com/articles/best-overlanding-fridges)
 
 Every Monday, we send one new gear review or head-to-head comparison — no fluff, no manufacturer freebies, no sponsored content.
 
@@ -84,14 +84,14 @@ Here are four starter-kit picks for a Jeep build:
 
 1. **Warn VR EVO 12-S Winch** — A winch option with synthetic rope, IP68 waterproofing, and a series-wound motor; check bumper-mount compatibility for your Jeep. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-winches)
 
-2. **MaxTrax MKII Recovery Boards** — Recovery boards; check the manufacturer's specifications for fitment and storage. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-recovery-gear)
+2. **MAXTRAX MKII Recovery Boards** — Traction boards you can roof-mount; the guide cites Australian-made fiber-reinforced engineering-grade nylon, six glove-friendly handles with a built-in shovel at each end, and a lifetime warranty. [See our guide →](https://trailbuiltoverland.com/articles/best-packable-overlanding-gear-that-earns-its-space.html#maxtrax-mkii)
 
 3. **Rigid Industries SR-Series 50" LED Light Bar** — An auxiliary lighting option available in flood, spot, and combo configurations; check compatibility with your bumper light mounts. [See our full review →](https://trailbuiltoverland.com/articles/best-off-road-light-bars)
 
 4. **Garmin inReach Mini 2** — A compact satellite communicator with a global SOS button for when you're in the backcountry without cell service. An option to consider for solo Jeep runs. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-gps-and-navigation-devices)
 
-**Editor's Pick: Warn VR EVO 12-S Winch**
-For many Jeep builds, a winch is a common recovery upgrade to research before a trail run. The Warn VR EVO 12-S is a premium winch option with synthetic rope, IP68 waterproofing, and a series-wound motor.
+**Editor's Pick: Warn ZEON 10-S Winch**
+For many Jeep builds, a winch is a common recovery upgrade to research before a trail run. The Warn ZEON 10-S is the winch guide's Best Overall pick; it uses a series-wound motor designed to sustain pulling power under prolonged loads and includes synthetic rope that is lighter than steel cable and floats. Confirm fitment, recovery rating, and mounting requirements for your Jeep.
 [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-winches)
 
 Every Monday, we send one new gear review or head-to-head comparison — no fluff, no manufacturer freebies, no sponsored content.
@@ -114,17 +114,17 @@ Van platforms offer interior space for a mobile basecamp, but electrical, sleepi
 
 Here are four starter-kit picks for a van build:
 
-1. **Renogy Solar Panels 200 Watt, N-Type Solar Panel** — A 200-watt panel option for larger solar collection; panel form factor and mounting need to match the vehicle and storage plan. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-solar-power-setup-guide)
+1. **Renogy Solar Panels 200 Watt, N-Type Solar Panel** — A 200-watt panel option for larger solar collection; panel form factor and mounting need to match the vehicle and storage plan. [See our guide →](https://trailbuiltoverland.com/articles/best-overlanding-solar-power-setup-guide)
 
 2. **Dometic CFX3 55 Fridge/Freezer** — A dual-zone fridge/freezer option for van builds; the dual-zone design lets you run fridge and freezer compartments simultaneously. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-fridges)
 
 3. **Garmin inReach Mini 2** — A compact satellite communicator with a global SOS button for van lifers who venture off the beaten path; check the manufacturer's specifications for service plan details. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-gps-and-navigation-devices)
 
-4. **MaxTrax MKII Recovery Boards** — Vans can get stuck differently than trucks and SUVs — often in soft sand or mud where the long wheelbase works against you. Recovery boards are one option to consider for van-specific situations. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-recovery-gear)
+4. **MAXTRAX MKII Recovery Boards** — Traction boards you can roof-mount; the guide cites Australian-made fiber-reinforced engineering-grade nylon, six glove-friendly handles with a built-in shovel at each end, and a lifetime warranty. Vans can get stuck differently than trucks and SUVs — often in soft sand or mud where the long wheelbase works against you. [See our guide →](https://trailbuiltoverland.com/articles/best-packable-overlanding-gear-that-earns-its-space.html#maxtrax-mkii)
 
-**Editor's Pick: Renogy Solar Panels 200 Watt, N-Type Solar Panel**
-Planning your electrical system is an important part of a van build. The Renogy 200W N-Type solar panel is the setup guide's 200-watt panel option; check the manufacturer's specifications for weight, output, and compatibility with your charge controller and battery.
-[See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-solar-power-setup-guide)
+**From our solar setup guide: Renogy Solar Panels 200 Watt, N-Type Solar Panel**
+Planning your electrical system is an important part of a van build. The Renogy Solar Panels 200 Watt, N-Type Solar Panel is listed in our solar setup guide as relevant for higher-consumption camps and longer stationary stays; panel form factor and mounting need to match the vehicle and storage plan.
+[See our guide →](https://trailbuiltoverland.com/articles/best-overlanding-solar-power-setup-guide)
 
 Every Monday, we send one new gear review or head-to-head comparison — no fluff, no manufacturer freebies, no sponsored content.
 
