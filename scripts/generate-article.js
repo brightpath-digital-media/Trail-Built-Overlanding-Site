@@ -1201,7 +1201,7 @@ function buildHTML({ slug, title, description, ogImage, topic, bodyHTML, date, d
       </div>
       <div class="sidebar-widget" style="margin-top:1.5rem">
         <h4>Find Your Rig Profile</h4>
-        <p style="font-size:0.9rem;color:var(--muted);margin-bottom:1rem">Take our 5-question quiz to get personalized gear picks for your vehicle.</p>
+        <p style="font-size:0.9rem;color:var(--muted);margin-bottom:1rem">Take our 5-question quiz to see buying guides based on your vehicle type.</p>
         <a href="../quiz.html" class="btn btn-primary" style="width:100%;text-align:center;display:block">Take the Quiz &rarr;</a>
       </div>
     </aside>
