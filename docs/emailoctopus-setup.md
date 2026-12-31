@@ -1,5 +1,7 @@
 # Trail Built Overlanding — EmailOctopus Setup Guide
 
+> **Note:** Live signup now goes through Klaviyo (`netlify/functions/subscribe.js`). EmailOctopus is kept only for rollback; this guide documents that rollback configuration.
+
 ## Overview
 
 This guide covers the complete EmailOctopus configuration for trailbuiltoverland.com, including the segmented welcome automation, DNS records, sender verification, and monthly reporting.
@@ -22,7 +24,7 @@ This guide covers the complete EmailOctopus configuration for trailbuiltoverland
 
 1. Go to **Forms → New Form → Embedded Form**
 2. Fields: Email (required), First Name (optional)
-3. Hidden field: `VehicleType` (pre-populated by the quiz via URL param)
+3. Hidden field: `VehicleType` (not pre-populated by the quiz; the current quiz.html does not pass it by URL parameter or hidden field)
 4. Success message: "You're in! Check your inbox for a welcome email."
 5. Copy the **Form ID** from the embed code (format: `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`).
 6. The homepage embed is configured with the Trail Built Newsletter form ID `03cf66a4-9cc4-11f1-8f8e-c1b53f5eaf9a`; replace it only when the hosted form is intentionally changed.
@@ -86,7 +88,7 @@ Send "Welcome to Trail Built" (generic fallback) → Exit
 ```
 
 **Notes:**
-- The quiz pre-populates `VehicleType` via the form hidden field
+- The quiz does not currently pre-populate `VehicleType` via URL parameter or form hidden field; live quiz signups go through the Netlify subscribe function (Klaviyo)
 - Homepage newsletter signup sends without a VehicleType → receives the generic fallback
 - Condition matching is case-insensitive in EmailOctopus
 
