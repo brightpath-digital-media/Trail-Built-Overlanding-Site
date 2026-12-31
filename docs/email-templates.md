@@ -88,7 +88,7 @@ Here are four starter-kit picks for a Jeep build:
 
 3. **Rigid Industries SR-Series 50" LED Light Bar** — An auxiliary lighting option available in flood, spot, and combo configurations; check compatibility with your bumper light mounts. [See our full review →](https://trailbuiltoverland.com/articles/best-off-road-light-bars)
 
-4. **Garmin inReach Mini 2** — A compact satellite communicator with a global SOS button for when you're in the backcountry without cell service. An option to consider for solo Jeep runs. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-gps-and-navigation-devices)
+4. **Garmin inReach Mini 2** — A compact satellite communicator with interactive SOS (active satellite subscription required) for when you're in the backcountry without cell service. An option to consider for solo Jeep runs. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-cb-radios-and-communication.html#garmin-inreach-mini-2)
 
 **Editor's Pick: Warn ZEON 10-S Winch**
 For many Jeep builds, a winch is a common recovery upgrade to research before a trail run. The Warn ZEON 10-S is the winch guide's Best Overall pick; it uses a series-wound motor designed to sustain pulling power under prolonged loads and includes synthetic rope that is lighter than steel cable and floats. Confirm fitment, recovery rating, and mounting requirements for your Jeep.
@@ -118,7 +118,7 @@ Here are four starter-kit picks for a van build:
 
 2. **Dometic CFX3 55 Fridge/Freezer** — A dual-zone fridge/freezer option for van builds; the dual-zone design lets you run fridge and freezer compartments simultaneously. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-fridges)
 
-3. **Garmin inReach Mini 2** — A compact satellite communicator with a global SOS button for van lifers who venture off the beaten path; check the manufacturer's specifications for service plan details. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-gps-and-navigation-devices)
+3. **Garmin inReach Mini 2** — A compact satellite communicator with interactive SOS (active satellite subscription required) for van lifers who venture off the beaten path; check the manufacturer's specifications for service plan details. [See our full review →](https://trailbuiltoverland.com/articles/best-overlanding-cb-radios-and-communication.html#garmin-inreach-mini-2)
 
 4. **MAXTRAX MKII Recovery Boards** — Traction boards you can roof-mount; the guide cites Australian-made fiber-reinforced engineering-grade nylon, six glove-friendly handles with a built-in shovel at each end, and a lifetime warranty. Vans can get stuck differently than trucks and SUVs — often in soft sand or mud where the long wheelbase works against you. [See our guide →](https://trailbuiltoverland.com/articles/best-packable-overlanding-gear-that-earns-its-space.html#maxtrax-mkii)
 
