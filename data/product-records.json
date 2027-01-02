@@ -1,3 +1,245 @@
 {
-  "products": []
+  "products": [
+    {
+      "id": "maxtrax-mkii",
+      "brand": "MAXTRAX",
+      "model": "MKII",
+      "makerUrl": "https://maxtraxus.com/products/maxtrax-mkii-gunmetal-grey",
+      "facts": [
+        {
+          "key": "Size",
+          "value": "45 in long x 13 in wide x 3.5 in high",
+          "sourceUrl": "https://maxtraxus.com/products/maxtrax-mkii-gunmetal-grey",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Weight",
+          "value": "7.5 lb per board, 15 lb per pair",
+          "sourceUrl": "https://maxtraxus.com/products/maxtrax-mkii-gunmetal-grey",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Material",
+          "value": "UV-stabilized engineering-grade reinforced nylon",
+          "sourceUrl": "https://maxtraxus.com/products/maxtrax-mkii-gunmetal-grey",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Warranty",
+          "value": "limited lifetime warranty against faulty materials and workmanship, terms apply",
+          "sourceUrl": "https://maxtraxus.com/products/maxtrax-mkii-gunmetal-grey",
+          "checkedOn": "2027-01-02"
+        }
+      ],
+      "image": {
+        "policy": "none"
+      },
+      "amazon": {
+        "asin": null,
+        "confirmedOn": null,
+        "confirmedHow": null
+      },
+      "lastCheckedOn": "2027-01-02"
+    },
+    {
+      "id": "tred-pro",
+      "brand": "TRED",
+      "model": "Pro",
+      "makerUrl": "https://tredoutdoors.com/collections/all/products/tred-pro",
+      "facts": [
+        {
+          "key": "Size",
+          "value": "1160 mm (45.67 in) long x 330 mm (12.99 in) wide x 65 mm (2.56 in) high",
+          "sourceUrl": "https://tredoutdoors.com/collections/all/products/tred-pro",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Weight",
+          "value": "18.08 lb per pair",
+          "sourceUrl": "https://tredoutdoors.com/collections/all/products/tred-pro",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Material",
+          "value": "custom blend engineered nylon",
+          "sourceUrl": "https://tredoutdoors.com/collections/all/products/tred-pro",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Load rating",
+          "value": "up to 4,960 lb per axle, or a vehicle up to 9,920 lb",
+          "sourceUrl": "https://tredoutdoors.com/collections/all/products/tred-pro",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "In the set",
+          "value": "a pair of boards and a pair of leashes",
+          "sourceUrl": "https://tredoutdoors.com/collections/all/products/tred-pro",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Warranty",
+          "value": "lifetime warranty",
+          "sourceUrl": "https://tredoutdoors.com/collections/all/products/tred-pro",
+          "checkedOn": "2027-01-02"
+        }
+      ],
+      "image": {
+        "policy": "none"
+      },
+      "amazon": {
+        "asin": null,
+        "confirmedOn": null,
+        "confirmedHow": null
+      },
+      "lastCheckedOn": "2027-01-02"
+    },
+    {
+      "id": "actiontrax-standard",
+      "brand": "ActionTrax",
+      "model": "Recovery Boards",
+      "makerUrl": "https://usactiontrax.com/products/actiontrax-red-pair",
+      "facts": [
+        {
+          "key": "Size",
+          "value": "44.5 in long x 12.88 in wide",
+          "sourceUrl": "https://usactiontrax.com/products/actiontrax-red-pair",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Stacked height",
+          "value": "3.5 in for a standard-tooth pair",
+          "sourceUrl": "https://usactiontrax.com/products/actiontrax-red-pair",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Made in",
+          "value": "the United States",
+          "sourceUrl": "https://usactiontrax.com/products/actiontrax-red-pair",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Teeth",
+          "value": "pre-formed drill holes for replacing worn teeth",
+          "sourceUrl": "https://usactiontrax.com/products/actiontrax-red-pair",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Warranty",
+          "value": "lifetime guarantee against defects, not covering teeth burned by wheel spin",
+          "sourceUrl": "https://usactiontrax.com/products/actiontrax-red-pair",
+          "checkedOn": "2027-01-02"
+        }
+      ],
+      "image": {
+        "policy": "none"
+      },
+      "amazon": {
+        "asin": null,
+        "confirmedOn": null,
+        "confirmedHow": null
+      },
+      "lastCheckedOn": "2027-01-02"
+    },
+    {
+      "id": "gotreads-xl",
+      "brand": "GoTreads",
+      "model": "XL",
+      "makerUrl": "https://gotreads.com/",
+      "facts": [
+        {
+          "key": "Size",
+          "value": "58 in long x 9 in wide x 1 in high unfolded",
+          "sourceUrl": "https://gotreads.com/",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Folded length",
+          "value": "12 in",
+          "sourceUrl": "https://gotreads.com/",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Weight",
+          "value": "7.5 lb each",
+          "sourceUrl": "https://gotreads.com/",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Material",
+          "value": "polypropylene copolymer blend with galvanized steel hinge pins",
+          "sourceUrl": "https://gotreads.com/",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Made in",
+          "value": "the United States",
+          "sourceUrl": "https://gotreads.com/",
+          "checkedOn": "2027-01-02"
+        }
+      ],
+      "image": {
+        "policy": "none"
+      },
+      "amazon": {
+        "asin": null,
+        "confirmedOn": null,
+        "confirmedHow": null
+      },
+      "lastCheckedOn": "2027-01-02"
+    },
+    {
+      "id": "bunker-indust-jack-base",
+      "brand": "Bunker Indust",
+      "model": "Traction Boards with Jack Lift Base",
+      "makerUrl": "https://bunkerindust.com/products/bunker-indust-offroad-traction-boards-with-jack-lift-base-mud-sand-snow-tire-recovery-ramps-for-4x4-jeep-truck-suv-atv-utv",
+      "facts": [
+        {
+          "key": "Size",
+          "value": "47.6 in long x 13 in wide x 1.8 in high",
+          "sourceUrl": "https://bunkerindust.com/products/bunker-indust-offroad-traction-boards-with-jack-lift-base-mud-sand-snow-tire-recovery-ramps-for-4x4-jeep-truck-suv-atv-utv",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Jack base",
+          "value": "7.28 in x 4.72 in",
+          "sourceUrl": "https://bunkerindust.com/products/bunker-indust-offroad-traction-boards-with-jack-lift-base-mud-sand-snow-tire-recovery-ramps-for-4x4-jeep-truck-suv-atv-utv",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Gross weight",
+          "value": "15.85 lb",
+          "sourceUrl": "https://bunkerindust.com/products/bunker-indust-offroad-traction-boards-with-jack-lift-base-mud-sand-snow-tire-recovery-ramps-for-4x4-jeep-truck-suv-atv-utv",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Material",
+          "value": "UV-stabilized reinforced nylon",
+          "sourceUrl": "https://bunkerindust.com/products/bunker-indust-offroad-traction-boards-with-jack-lift-base-mud-sand-snow-tire-recovery-ramps-for-4x4-jeep-truck-suv-atv-utv",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Maximum load",
+          "value": "4 tons (8,818 lb)",
+          "sourceUrl": "https://bunkerindust.com/products/bunker-indust-offroad-traction-boards-with-jack-lift-base-mud-sand-snow-tire-recovery-ramps-for-4x4-jeep-truck-suv-atv-utv",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Warranty",
+          "value": "1 year",
+          "sourceUrl": "https://bunkerindust.com/products/bunker-indust-offroad-traction-boards-with-jack-lift-base-mud-sand-snow-tire-recovery-ramps-for-4x4-jeep-truck-suv-atv-utv",
+          "checkedOn": "2027-01-02"
+        }
+      ],
+      "image": {
+        "policy": "none"
+      },
+      "amazon": {
+        "asin": null,
+        "confirmedOn": null,
+        "confirmedHow": null
+      },
+      "lastCheckedOn": "2027-01-02"
+    }
+  ]
 }

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Recovery boards">
+<rect width="800" height="450" fill="#1f2a22"/>
+<g fill="#c8792a"><rect x="150" y="120" width="500" height="70" rx="35"/><rect x="150" y="260" width="500" height="70" rx="35"/></g>
+<g fill="#1f2a22"><circle cx="190" cy="155" r="14"/><circle cx="190" cy="295" r="14"/><circle cx="250" cy="155" r="14"/><circle cx="250" cy="295" r="14"/><circle cx="310" cy="155" r="14"/><circle cx="310" cy="295" r="14"/><circle cx="370" cy="155" r="14"/><circle cx="370" cy="295" r="14"/><circle cx="430" cy="155" r="14"/><circle cx="430" cy="295" r="14"/><circle cx="490" cy="155" r="14"/><circle cx="490" cy="295" r="14"/><circle cx="550" cy="155" r="14"/><circle cx="550" cy="295" r="14"/><circle cx="610" cy="155" r="14"/><circle cx="610" cy="295" r="14"/></g>
+</svg>
