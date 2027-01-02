@@ -17,6 +17,7 @@ const https = require('https');
 const crypto = require('crypto');
 const { execFileSync } = require('child_process');
 const { createAsinVerifier } = require('./asin-verification');
+const { isAmazonWebUrl } = require('./amazon-hold');
 const { classifyRunReport, otherFailuresAccounted, readRunReport } = require('./lookup-outage');
 const { assertNoPriceClaims, describeClaims, findPriceClaims } = require('./no-price-claims');
 
@@ -562,6 +563,10 @@ function downloadProductImage(imageUrl, destination) {
     }
     if (parsed.protocol !== 'https:') {
       reject(new Error('Creators API product image URL must use HTTPS'));
+      return;
+    }
+    if (isAmazonWebUrl(parsed.href)) {
+      reject(new Error('Amazon image downloads are on hold; only an image already in the repository can be used'));
       return;
     }
     const request = https.get(parsed, { timeout: 15000, headers: { 'User-Agent': 'TrailBuiltProductImageSync/1.0' } }, response => {

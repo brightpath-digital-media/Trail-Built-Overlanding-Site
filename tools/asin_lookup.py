@@ -89,7 +89,7 @@ class ASINResult:
         self.match_score = match_score
         self.price = price
         self.image_url = image_url
-        self.source = source   # "creators_api" or "scrape"
+        self.source = source   # "creators_api" or "hold"
         self.error = error
 
     @property
@@ -344,52 +344,14 @@ def search_catalog_items(query: str, item_count: int = 10) -> list[dict]:
 # ─────────────────────────────────────────────────────────────────────────────
 # Fallback: scrape public Amazon product page
 # ─────────────────────────────────────────────────────────────────────────────
+PAGE_LOOKUP_HOLD = "public Amazon page lookups are on hold; not requested"
+
+
 def _scrape_amazon(asin: str) -> tuple[Optional[str], Optional[str]]:
-    """
-    Fetch the public Amazon product page and extract the title.
-    Returns (title, None) on success, (None, error_message) on failure.
-    """
-    url = f"https://www.amazon.com/dp/{asin}"
-    headers = {
-        "User-Agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/124.0.0.0 Safari/537.36"
-        ),
-        "Accept-Language": "en-US,en;q=0.9",
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    }
-    try:
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            html = resp.read().decode("utf-8", errors="replace")
-
-        m = re.search(r'id="productTitle"[^>]*>\s*([^<]{5,300})', html)
-        if m:
-            return m.group(1).strip(), None
-
-        m2 = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]{5,300})"', html)
-        if m2:
-            return m2.group(1).strip(), None
-
-        if "robot" in html.lower() or "captcha" in html.lower():
-            return None, "Amazon returned a bot-check page"
-        if "Sorry, we just need to make sure you" in html:
-            return None, "Amazon rate-limited the request"
-
-        return None, "Title not found in page HTML"
-
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return None, "ASIN not found (HTTP 404)"
-        return None, f"HTTP {e.code}: {e.reason}"
-    except Exception as e:
-        return None, str(e)
+    """Removed under the owner's hold of 2026-12-14: no build, workflow or tool may request Amazon pages or Amazon image hosts."""
+    return None, PAGE_LOOKUP_HOLD
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Public API
-# ─────────────────────────────────────────────────────────────────────────────
 def verify_asin(asin: str, expected_name: str) -> ASINResult:
     """
     Verify that an ASIN resolves to a live Amazon listing and that the
@@ -455,15 +417,14 @@ def verify_asin(asin: str, expected_name: str) -> ASINResult:
                 source="creators_api", error=f"Creators API lookup failed: {e}"
             )
 
-    # ── Fallback: scrape public page only when no API credentials exist ──────
-    time.sleep(0.5)
+    # ── No API credentials: public page lookups are on hold ──────────────────
     title, err = _scrape_amazon(asin)
     if err:
         return ASINResult(
             asin=asin, expected_name=expected_name,
             amazon_title=None, resolves=False, title_match=False,
             match_score=0.0, price=None, image_url=None,
-            source="scrape", error=err
+            source="hold", error=err
         )
 
     matches, score = _title_matches(expected_name, title or "")

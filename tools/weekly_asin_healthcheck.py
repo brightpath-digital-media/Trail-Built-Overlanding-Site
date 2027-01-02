@@ -320,7 +320,9 @@ def validate_site(site: dict) -> dict:
                 asin_cache[cache_key] = verify_asin(asin, product["name"])
                 time.sleep(REQUEST_DELAY_SECONDS)
             catalog_result = asin_cache[cache_key]
-            if not catalog_result.ok:
+            if catalog_result.source == "hold":
+                report["inconclusive"] += 1
+            elif not catalog_result.ok:
                 if catalog_result.source == "scrape" and catalog_result.error and any(
                     token in catalog_result.error.lower() for token in ("bot-check", "rate-limit", "http 500", "http 503")
                 ):
