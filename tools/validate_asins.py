@@ -285,6 +285,12 @@ def validate_records(records: list[dict], static_only: bool, remote_lookups_disa
             continue
 
         live = verify_asin(record["asin"], record["product"])
+        if live.source == "hold":
+            # No request was made, so this is unverified rather than dead.
+            result.update({"status": "UNVERIFIED", "issue": live.error})
+            report["unverified_live_checks"] += 1
+            report["products"].append(result)
+            continue
         result.update({
             "status": "PASS" if live.ok else "FAIL",
             "amazon_title": live.amazon_title,
