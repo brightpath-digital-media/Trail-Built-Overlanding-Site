@@ -56,7 +56,7 @@ function filesWithExtensions(relative, extensions) {
 
 function copySources() {
   return [
-    ...existing('index.html'), ...existing('about.html'), ...existing('reviews.html'),
+    ...existing('index.html'), ...existing('about.html'), ...existing('privacy.html'), ...existing('reviews.html'),
     ...existing('build-guides.html'), ...existing('quiz.html'),
     ...filesWithExtensions('articles', ['.html']), ...filesWithExtensions('categories', ['.html']),
     ...filesWithExtensions('templates', ['.html']), ...filesWithExtensions('email-templates', ['.html']),

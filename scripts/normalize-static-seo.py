@@ -73,7 +73,7 @@ def process(path: Path) -> bool:
     return True
 
 
-pages = [ROOT / "index.html", ROOT / "reviews.html", ROOT / "build-guides.html", ROOT / "quiz.html", ROOT / "about.html"]
+pages = [ROOT / "index.html", ROOT / "reviews.html", ROOT / "build-guides.html", ROOT / "quiz.html", ROOT / "about.html", ROOT / "privacy.html"]
 pages.extend((ROOT / "articles").glob("*.html"))
 pages.extend((ROOT / "categories").glob("*.html"))
 
