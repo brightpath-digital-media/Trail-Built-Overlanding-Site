@@ -16,6 +16,7 @@ from urllib.parse import parse_qs, urlparse
 REPO = Path(__file__).resolve().parents[1]
 ARTICLES = REPO / "articles"
 TAG = "trailbuiltove-20"
+SEARCH_LINKS = json.loads((REPO / "content-policy.json").read_text()).get("amazonSearchLinks") is True
 CONCEPT_GUIDES = {"best-diesel-vs-gasoline-for-overlanding.html"}
 
 
@@ -196,6 +197,8 @@ def main() -> int:
                 failures.append(f"{label}: product ASIN {asin} is missing an in-block direct CTA")
 
         for attrs, href in amazon_anchors(raw):
+            if SEARCH_LINKS and re.fullmatch(rf"https://www\.amazon\.com/s\?k=[^&#]+&(?:amp;)?tag={re.escape(TAG)}", href):
+                continue
             match = re.search(r"amazon\.com/dp/([A-Z0-9]{10})", href, re.I)
             if not match:
                 failures.append(f"{label}: non-direct Amazon link: {href}")
