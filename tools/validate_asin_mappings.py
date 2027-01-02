@@ -413,35 +413,8 @@ class CreatorsClient:
 
 
 def scrape_lookup(asin: str) -> LookupResult:
-    url = f"https://www.amazon.com/dp/{asin}"
-    request = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36",
-            "Accept-Language": "en-US,en;q=0.9",
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        },
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=15) as response:
-            status = response.status
-            page = response.read().decode("utf-8", errors="replace")
-    except urllib.error.HTTPError as error:
-        if error.code == 404:
-            return LookupResult("DEAD", None, "scrape", "Amazon product page returned HTTP 404")
-        if error.code in {403, 429}:
-            return LookupResult("INCONCLUSIVE", None, "scrape", f"Amazon returned HTTP {error.code} (bot/rate block)")
-        return LookupResult("INCONCLUSIVE", None, "scrape", f"Amazon returned HTTP {error.code}")
-    except Exception as error:
-        return LookupResult("INCONCLUSIVE", None, "scrape", f"Amazon request failed: {error}")
-
-    page_lower = page.lower()
-    if status in {403, 429} or "captcha" in page_lower or "robot check" in page_lower or "sorry, we just need to make sure" in page_lower:
-        return LookupResult("INCONCLUSIVE", None, "scrape", "Amazon returned a bot-check or rate-limit page")
-    title_match = TITLE_RE.search(page) or OG_TITLE_RE.search(page)
-    if title_match:
-        return LookupResult("LIVE", clean_text(title_match.group(1)), "scrape", "")
-    return LookupResult("INCONCLUSIVE", None, "scrape", "Amazon page did not expose a product title")
+    """Removed under the owner's hold of 2026-12-14: no build, workflow or tool may request Amazon pages or Amazon image hosts."""
+    return LookupResult("INCONCLUSIVE", None, "hold", "public Amazon page lookups are on hold; not requested")
 
 
 def extract_links(html_file: Path) -> list[dict[str, str]]:
