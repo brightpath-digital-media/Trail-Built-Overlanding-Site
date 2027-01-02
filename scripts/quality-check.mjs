@@ -2,6 +2,13 @@ import fs from 'fs';
 import path from 'path';
 
 const root = process.cwd();
+
+// Boxes backed by a maker-sourced record (data/product-records.json) carry no photo and may link to the maker.
+// scripts/product-records.mjs checks their image reason and link; the count rule below applies to them as usual.
+const readJson = (file) => (fs.existsSync(path.join(root, file)) ? JSON.parse(fs.readFileSync(path.join(root, file), 'utf8')) : null);
+const RECORD_IDS = new Set(readJson('content-policy.json')?.makerSourcedRecords === true
+  ? (readJson('data/product-records.json')?.products ?? []).map((record) => record.id)
+  : []);
 const LEGACY_MIN_PRODUCT_BOX_ARTICLES = [
   'articles/best-overlanding-first-aid-kit-essentials.html',
   'articles/best-overlanding-water-storage-and-filtration.html',
@@ -134,6 +141,7 @@ for (const article of productBoxValidationArticles) {
   // remain a content defect worth surfacing.
   for (const [i, match] of boxes.entries()) {
     const box = match[0];
+    if (RECORD_IDS.has(box.match(/^<div class="product-box" data-record="([^"]*)"/)?.[1])) continue;
     const title = box.match(/<h4[^>]*>([\s\S]*?)<\/h4>/i)?.[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() || '';
     const isApprovedTextFirst = IMAGELESS_PRODUCT_EXCEPTIONS.has(`${article}::${title}`);
     if (!isApprovedTextFirst && !/class="product-box-image"/.test(box)) errors.push(`${article}: product box ${i + 1} missing product image wrapper`);

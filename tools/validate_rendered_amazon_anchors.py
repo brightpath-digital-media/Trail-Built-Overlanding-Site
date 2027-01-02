@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import html as html_module
+import json
 import re
 import sys
 from dataclasses import dataclass
@@ -18,6 +19,9 @@ from urllib.parse import parse_qs, urlparse
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TAG = "trailbuiltove-20"
+# Search links pass only while content-policy.json turns them on.
+_POLICY = REPO_ROOT / "content-policy.json"
+SEARCH_LINKS = _POLICY.exists() and json.loads(_POLICY.read_text()).get("amazonSearchLinks") is True
 ASIN_PATH = re.compile(r"^/dp/[A-Z0-9]{10}(?:/|$)", re.I)
 
 
@@ -51,7 +55,8 @@ def validate(anchor: Anchor, affiliate_tag: str) -> str | None:
     parsed = urlparse(anchor.href)
     if not is_amazon_url(anchor.href):
         return None
-    if not ASIN_PATH.match(parsed.path):
+    search_link = SEARCH_LINKS and parsed.path == "/s" and bool(parse_qs(parsed.query).get("k"))
+    if not search_link and not ASIN_PATH.match(parsed.path):
         return "Amazon destination must use /dp/{10-character ASIN}"
     tag = (parse_qs(parsed.query).get("tag") or [""])[0]
     if tag != affiliate_tag:
