@@ -24,6 +24,7 @@ const staticPages = [
   { url: "/build-guides.html", priority: "0.9", changefreq: "weekly"  },
   { url: "/quiz.html",         priority: "0.8", changefreq: "monthly" },
   { url: "/about.html",        priority: "0.5", changefreq: "monthly" },
+  { url: "/privacy.html",      priority: "0.3", changefreq: "yearly" },
 ];
 
 // ── Category pages ─────────────────────────────────────────────────────────────
